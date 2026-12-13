@@ -1,0 +1,44 @@
+[
+  {
+    "name": "fresco-3.7.0",
+    "url": "https://raw.githubusercontent.com/facebook/fresco/v3.7.0/LICENSE",
+    "scope": "release-tag candidate",
+    "status": "collected; applicability pending",
+    "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+  },
+  {
+    "name": "fbjni-0.7.0",
+    "url": "https://raw.githubusercontent.com/facebookincubator/fbjni/v0.7.0/LICENSE",
+    "scope": "release-tag candidate",
+    "status": "collected; applicability pending",
+    "sha256": "f62d190c08e2b300b45780f0b3cabcacc78d0e373f7a0de79d31f82b084d35ea"
+  },
+  {
+    "name": "expo-root",
+    "url": "https://raw.githubusercontent.com/expo/expo/main/LICENSE",
+    "scope": "branch head; NOT exact router version",
+    "status": "collected; applicability pending",
+    "sha256": "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4"
+  },
+  {
+    "name": "standard-navigation",
+    "url": "https://raw.githubusercontent.com/react-navigation/standard-navigation/main/LICENSE",
+    "scope": "branch head; NOT exact version",
+    "status": "collected; applicability pending",
+    "sha256": "77aa111867b23a7dd45fd66c958c410a0a4b09f2f49e1ea0c16af01d1582d291"
+  },
+  {
+    "name": "ionicons",
+    "url": "https://raw.githubusercontent.com/ionic-team/ionicons/main/LICENSE",
+    "scope": "branch head; font provenance unresolved",
+    "status": "collected; applicability pending",
+    "sha256": "c89dabc60b2e4e1a04b33bd7010b5a56bb4725ffe8c00d793a5ae009fbbfebd8"
+  },
+  {
+    "name": "hermes",
+    "url": "https://raw.githubusercontent.com/facebook/hermes/static_h/LICENSE",
+    "scope": "branch head; NOT exact artifact version",
+    "status": "collected; applicability pending",
+    "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+  }
+]

@@ -1,0 +1,7 @@
+# DipLens — Privacy notice
+
+In-app agreement version: 2026-12-13-v2.
+
+DipLens saves local Watchlist, alert and app preferences. Market and news observations are held in memory for up to 24 hours, until the app session ends, or until provider authorization expires. Market and news requests go through a Cloudflare Worker; network services may process IP addresses and request metadata. If you optionally connect a wallet, its public address is used for Solana RPC queries, balance, activity and Seeker identity checks. Wallet authorization is handled by the wallet adapter and wallet app. Ownership verification checks an off-chain signature locally; DipLens does not request private keys or initiate transfers. Publisher links open external sites with their own privacy terms. Uninstalling or clearing app data removes local app preferences and saved review access on Android; disconnecting revokes the app wallet session through the adapter. A private review access code is saved using Android secure credential storage and sent only to the DipLens Worker to authorize automatic foreground launch and manual intelligence retrieval. The code can be cleared in Settings and expires when provider authorization ends. No wallet is required. Clearing the review code does not delete already retrieved observations; they expire under the retention policy.
+
+See also [Supplemental disclaimer](DISCLAIMER.md).

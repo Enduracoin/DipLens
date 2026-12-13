@@ -1,0 +1,11 @@
+# Independent backend setup
+
+The supplied `backend/wrangler.toml` is a disabled reference configuration. Do not deploy it unchanged into an account with an existing live Worker. Use a distinct Worker name and your own account, authorized CoinGecko plan, rate limit namespace and review policy. No TEF credential, quota balance or subscription is transferred.
+
+1. Use a compatible Wrangler CLI (qualification used 4.173.1) with an authorized Cloudflare account. Install separately if required. Inspect `backend/wrangler.toml`; keep PROVIDER_ENABLED, NEWS_ENABLED and CACHE_APPROVED false. Set your authorized QUOTA_START, QUOTA_END, QUOTA_CAP and QUOTA_MINUTE_CAP. Deploy only to your own Worker.
+2. Set COINGECKO_API_KEY and DIPLENS_REVIEW_CODE using `wrangler secret put` with private inputs. Never commit them, print them, or put the provider key in an Expo variable.
+3. The Durable Object named `diplens-analyst-2026-singleton` uses the `SCHEMA` constant in `backend/src/service.mjs`. Provision its SQLite table and exactly one quota row through the owner's Cloudflare Data Studio for that instance; the policy values must match configuration and the time fields must be valid (last_at within policy, minute_bucket=floor(last_at/60)). Start a genuinely new instance with used=0 and minute_used=0 only under a new authorized budget. Never reset an existing live ledger or reuse TEF's quota. There is no public initialization endpoint.
+4. Update REVIEW_ORIGIN and REVIEW_END in `src/features/access/data-access/review-access.ts` to your exact HTTPS Worker origin and authorized expiry; adjust matching tests and rebuild. Check any other fixed policy/test references before deployment.
+5. Run offline tests, check provider rights and billing, then enable only authorized services. Verify unauthorized requests are denied before upstream use. Keep caching disabled unless your agreement explicitly permits it. Monitor the quota ledger and revoke access after the authorized period.
+
+Local verification: `node --test backend/tests/service.test.mjs`. The code is independently buildable and offline-tested; a new operator's full independent hosted deployment was not exercised in the release qualification.

@@ -1,0 +1,27 @@
+name = "diplens-market-candidate"
+main = "src/index.mjs"
+compatibility_date = "2026-12-10"
+workers_dev = true
+preview_urls = false
+[observability]
+enabled = false
+[vars]
+PROVIDER_ENABLED = "false"
+NEWS_ENABLED = "false"
+CACHE_APPROVED = "false"
+QUOTA_START = "1797033600"
+QUOTA_END = "1798675200"
+QUOTA_CAP = "300"
+QUOTA_MINUTE_CAP = "12"
+[[durable_objects.bindings]]
+name = "QUOTA"
+class_name = "DipLensQuota"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["DipLensQuota"]
+[[ratelimits]]
+name = "CLIENT_LIMIT"
+namespace_id = "10612026"
+[ratelimits.simple]
+limit = 6
+period = 60
