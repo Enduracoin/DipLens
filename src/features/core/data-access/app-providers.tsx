@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import type { AppIdentity } from '@wallet-ui/react-native-kit'
 import { MobileWalletProvider } from '@wallet-ui/react-native-kit'

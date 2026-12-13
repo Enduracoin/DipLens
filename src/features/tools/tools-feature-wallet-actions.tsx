@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import { useMobileWallet } from '@wallet-ui/react-native-kit'
 
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'

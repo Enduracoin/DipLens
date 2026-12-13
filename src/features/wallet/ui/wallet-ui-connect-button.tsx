@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import { Button, type ButtonRootProps } from 'heroui-native/button'
 import { useToast } from 'heroui-native/toast'
 import { type PropsWithChildren, useState } from 'react'

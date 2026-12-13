@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import { type ReactNode, useState } from 'react'
 import { View } from 'react-native'
 import { Button } from 'heroui-native/button'

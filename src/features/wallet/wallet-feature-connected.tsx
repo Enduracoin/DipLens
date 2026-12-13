@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import Ionicons from '@expo/vector-icons/Ionicons'
 import type { Account, useMobileWallet } from '@wallet-ui/react-native-kit'
 import { Link } from 'expo-router'

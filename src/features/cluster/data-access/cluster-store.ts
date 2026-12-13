@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import { atom, computed } from 'nanostores'
 import {
   createSolanaDevnet,

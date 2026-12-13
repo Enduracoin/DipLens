@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import { useState } from 'react'
 import { ReviewAccessCard } from '@/features/access/ui/review-access-card'
 import { PRIVACY_TEXT, TERMS_TEXT } from '@/features/access/data-access/agreement'

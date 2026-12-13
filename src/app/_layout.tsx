@@ -1,3 +1,4 @@
+// Modified by The Enduracoin Foundation LLC for DipLens (2026).
 import '../global.css'
 import { Stack } from 'expo-router/stack'
 import { AppProviders } from '@/features/core/data-access/app-providers'
