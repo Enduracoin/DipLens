@@ -16,10 +16,7 @@ A native Android market-awareness application for Solana and Seeker, developed b
 
 **Release materials:** [Third-party notices](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-Third-Party-Notices.zip) · [SHA-256 checksums](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-SHA256SUMS.txt)
 
-
-
-The release links above are intended publication URLs
-and become functional when the official release is published.
+DipLens v1.0.3 is publicly available. Download the APK using the link above and verify its integrity against the provided SHA-256 checksum.
 
 Version 1.0.3 (version code 4), Android ARM64, package `com.enduracoin.diplens`. Download the official TEF-signed APK, verify the SHA-256 below, install on your Seeker or compatible Android device, and accept the usage agreement. Android may require temporary permission to install from your chosen trusted source. Turn that permission off afterward. An optional compatible Mainnet wallet supports connect and off-chain ownership verification; no funded wallet is required.
 
