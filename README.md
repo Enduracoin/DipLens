@@ -16,9 +16,7 @@ A native Android market-awareness application for Solana and Seeker, developed b
 
 **Release materials:** [Third-party notices](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-Third-Party-Notices.zip) · [SHA-256 checksums](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-SHA256SUMS.txt)
 
-**Demonstration:** [Watch DipLens in action](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens_Demo_v103_Fenrir_r4.mp4)
 
-**Integrity verification:** [SHA256SUMS.txt](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/SHA256SUMS.txt)
 
 The release links above are intended publication URLs
 and become functional when the official release is published.
