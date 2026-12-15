@@ -49,7 +49,19 @@ Built from a Solana Mobile template using Expo and React Native, DipLens connect
 
 ## Screenshots
 
-[Insert 2–4 approved screenshots or GIFs here before publication, with data attribution and capture dates.]
+| Markets | Market Alerts | My SKR Intelligence |
+| :---: | :---: | :---: |
+| ![Markets](docs/screenshots/01-Markets.png) | ![Market Alerts](docs/screenshots/02-Market-Alerts.png) | ![My SKR Intelligence](docs/screenshots/04-My-SKR-Intelligence.png) |
+
+Captured on December 13, 2026, on a physical Solana Seeker.
+
+Market data provided by [CoinGecko API](https://www.coingecko.com/en/api) /
+[GeckoTerminal](https://www.geckoterminal.com/).
+Wallet balance obtained through Solana RPC.
+
+Screenshots show historical selected-pool observations,
+not live quotations. The SKR screenshot uses a zero-balance
+demonstration wallet. For informational purposes only.
 
 ## Setup and build
 
