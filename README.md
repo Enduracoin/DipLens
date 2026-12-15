@@ -10,7 +10,11 @@ A native Android market-awareness application for Solana and Seeker, developed b
 
 **Release:** [DipLens v1.0.3](https://github.com/Enduracoin/DipLens/releases/tag/v1.0.3)
 
-**APK:** [Download DipLens for Android](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-arm64.apk)
+**APK:** [Download DipLens v1.0.3 for Android ARM64](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-arm64.apk)
+
+**Demonstration:** [Watch the 2-minute, 39-second video](https://youtu.be/SVHWw0PiLNI)
+
+**Release materials:** [Third-party notices](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-Third-Party-Notices.zip) · [SHA-256 checksums](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens-v1.0.3-SHA256SUMS.txt)
 
 **Demonstration:** [Watch DipLens in action](https://github.com/Enduracoin/DipLens/releases/download/v1.0.3/DipLens_Demo_v103_Fenrir_r4.mp4)
 
@@ -21,7 +25,7 @@ and become functional when the official release is published.
 
 Version 1.0.3 (version code 4), Android ARM64, package `com.enduracoin.diplens`. Download the official TEF-signed APK, verify the SHA-256 below, install on your Seeker or compatible Android device, and accept the usage agreement. Android may require temporary permission to install from your chosen trusted source. Turn that permission off afterward. An optional compatible Mainnet wallet supports connect and off-chain ownership verification; no funded wallet is required.
 
-Hosted intelligence is a restricted competition preview. An authorized reviewer receives a short access code through an approved private channel. Enter it once in Settings → Review access. Market intelligence loads automatically on an authorized foreground launch, with news completing progressively (about one minute in the qualified test). Select an asset to inspect the corresponding evidence. No refresh is necessary just to navigate. Access and upstream data are subject to quota, provider permissions and the review period. No public code or provider credentials are distributed.
+Hosted intelligence is a restricted competition preview. Hosted market and news access is currently disabled pending confirmation of provider usage and reviewer-access arrangements. The demonstration video shows previously validated live data from a physical Seeker. Authorized reviewers may contact TEF through the competition organizers regarding controlled access. Access is subject to provider permissions, quota and availability. No provider credentials or review codes are distributed publicly. Independent backend setup instructions are provided below.
 
 APK SHA-256: `170f62a8dbec3b84cc33a2393641709a241a092b726bf4b86e9bdd94d0202408`
 
